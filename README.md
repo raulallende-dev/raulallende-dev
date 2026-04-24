@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi there, I'm Raul Allende 👋
 
-<!--
-**raulallende-dev/raulallende-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer with over 10 years of experience in the industry. 
+Currently based in Austin, TX, and specializing in modern web technologies.
 
-Here are some ideas to get you started:
+### 🚀 What I'm doing now
+- 👨‍💻 Refreshing and mastering the **PERN Stack** (PostgreSQL, Express, React, Node.js).
+- 🏗️ Deep diving into **TypeScript** for enterprise-scale applications.
+- ☁️ Exploring Cloud Infrastructure and Docker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+- **Languages:** JavaScript (ES6+), TypeScript.
+- **Frontend:** React, Next.js, HTML5, CSS3 (Tailwind).
+- **Backend:** Node.js, Express.
+- **Databases:** PostgreSQL, MongoDB.
+
+### 📬 Connect with me
+- [LinkedIn](https://www.linkedin.com/in/raulallende)
+- [Gmail](mailto:raulallende.dev@gmail.com)
+
+*"10 years of logic meets modern tech standards."*
